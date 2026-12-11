@@ -1,0 +1,9 @@
+{
+  "job": "CARD-HEART",
+  "assetId": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-four-chamber-heart-atrial-ventricular-septum-and-valvular-annuli-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "The adult heart reference models four chambers, the atrial and ventricular septa and valvular annuli.",
+  "openScope": "Blood-flow calibration, detailed leaflet deformation and individualized congenital comparisons remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave64\\card-four-chamber-heart-r2"
+}
